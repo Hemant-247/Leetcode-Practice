@@ -8,7 +8,7 @@ class Solution {
                 ones++;
             }
         }
-   if(ones==0) return 0;
+        if(ones==0) return 0;
         int[] arr = new int[2 * n];
 
         for (int i = 0; i < n; i++) {
@@ -18,7 +18,7 @@ class Solution {
         int i = 0, j = 0;
         int count = 0;
         int ans = Integer.MAX_VALUE;
-        while (j < 2 * n - 1) {
+        while (j <arr.length) {
             if (arr[j] == 1) {
                 count++;
             }
